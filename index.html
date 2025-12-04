@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Todo sobre las Hormigas — Variedades, Curiosidades y Comportamiento</title>
+  <meta name="description" content="Página informativa sobre las hormigas: variedades, curiosidades, importancia ecológica, modos de ataque y defensa, recolección y más." />
+  <style>
+    :root{
+      --bg:#f7fafc;
+      --card:#ffffff;
+      --accent:#2b6cb0;
+      --muted:#6b7280;
+      --border:#e6edf3;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.6}
+    header{background:linear-gradient(90deg,var(--accent),#4c9bd6);color:#fff;padding:36px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    h1{margin:0;font-size:clamp(1.6rem,3vw,2.4rem)}
+    p.lead{margin:8px 0 0;opacity:.95}
+    nav{margin-top:18px}
+    nav a{color:rgba(255,255,255,.95);margin-right:14px;text-decoration:none;font-weight:600}
+
+    main{display:grid;grid-template-columns:1fr 320px;gap:24px;padding:20px 0}
+    article{background:var(--card);border:1px solid var(--border);padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(11,22,40,0.04)}
+    aside{position:relative}
+    .card{background:var(--card);border:1px solid var(--border);padding:16px;border-radius:10px;margin-bottom:18px}
+    section h2{margin-top:0}
+    ul{padding-left:1.05rem}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .species{border-radius:8px;padding:12px;border:1px solid var(--border);background:linear-gradient(180deg,#fff,#fbfdff)}
+    .muted{color:var(--muted)}
+    footer{margin-top:28px;padding:18px 0;color:var(--muted);text-align:center}
+
+    /* responsive */
+    @media (max-width:980px){main{grid-template-columns:1fr}aside{order:2}}
+
+    /* tiny interactive styles */
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+    .tab{padding:8px 12px;border-radius:999px;border:1px solid var(--border);cursor:pointer;background:#fff}
+    .tab.active{background:var(--accent);color:#fff;border-color:transparent}
+    .hidden{display:none}
+    .faq{margin-top:8px}
+    .faq summary{cursor:pointer;padding:10px;border-radius:8px;border:1px solid var(--border);background:#fff}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Hormigas: guía completa — variedades, curiosidades y comportamiento</h1>
+      <p class="lead">Explora las principales especies de hormigas, su importancia ecológica, cómo atacan y se defienden, sus estrategias de recolección y datos curiosos.</p>
+      <nav>
+        <a href="#variedades">Variedades</a>
+        <a href="#comportamiento">Comportamiento</a>
+        <a href="#importancia">Importancia</a>
+        <a href="#curiosidades">Curiosidades</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <main>
+      <article>
+        <section id="intro">
+          <h2>Introducción</h2>
+          <p>Las hormigas (familia <em>Formicidae</em>) son insectos sociales emparentados con avispas y abejas. Existen más de 14.000 especies descritas y se encuentran en casi todos los hábitats terrestres del planeta. Forman colonias organizadas con castas —reinas, obreras, soldados y machos reproductores— y muestran comportamientos complejos como agricultura (hongos), guerra, pastoreo y cooperación en recolección.</p>
+        </section>
+
+        <section id="variedades">
+          <h2>Variedades y especies destacadas</h2>
+          <p class="muted">A continuación algunas especies representativas —cada una con rasgos de ataque, defensa y recolección.</p>
+
+          <div class="grid-3" style="margin-top:12px">
+            <div class="species">
+              <h3>Hormiga cortadora de hojas (<em>Atta</em>, <em>Acromyrmex</em>)</h3>
+              <p class="muted">También llamadas cortadoras; cultivadoras de hongos.</p>
+              <ul>
+                <li><strong>Modo de recolección:</strong> Cortan hojas y las llevan al nido para cultivar hongos.</li>
+                <li><strong>Defensa:</strong> Soldados con mandíbulas fuertes; uso de números para abrumar.</li>
+                <li><strong>Ataque:</strong> No suelen cazar grandes presas; atacan áreas de vegetación y cultivos.</li>
+                <li><strong>Importancia:</strong> Reciclaje de materia vegetal y modificación del suelo.</li>
+              </ul>
+            </div>
+
+            <div class="species">
+              <h3>Hormiga de fuego (<em>Solenopsis invicta</em>)</h3>
+              <p class="muted">Especie invasora muy agresiva con picadura dolorosa.</p>
+              <ul>
+                <li><strong>Modo de ataque:</strong> Pican y liberan feromonas para llamar refuerzos; atacan en enjambre.</li>
+                <li><strong>Defensa:</strong> Picadura con veneno alcaloide (piperidina).</li>
+                <li><strong>Recolección:</strong> Omnívoras: presas vivas, insectos muertos, néctar y semillas.</li>
+                <li><strong>Impacto:</strong> Dañina para fauna nativa, agricultura y humanos.</li>
+              </ul>
+            </div>
+
+            <div class="species">
+              <h3>Hormiga legionaria/ejército (<em>Eciton</em>, <em>Dorylus</em>)</h3>
+              <p class="muted">Conocidas por sus columnas de forrajeo masivas.</p>
+              <ul>
+                <li><strong>Modo de ataque:</strong> Patrullan en masa, devoran pequeñas presas y animales inmóviles.</li>
+                <li><strong>Defensa:</strong> Gran número y mandíbulas en las obreras; movimiento rápido.</li>
+                <li><strong>Recolección:</strong> Cazan insectos y pequeños vertebrados durante sus marchas.</li>
+                <li><strong>Comportamiento:</strong> No construyen nidos permanentes; forman bivouacs con sus cuerpos.</li>
+              </ul>
+            </div>
+
+            <div class="species">
+              <h3>Hormiga carpintera (<em>Camponotus</em>)</h3>
+              <p class="muted">Taladran madera para construir galerías (no comen madera).</p>
+              <ul>
+                <li><strong>Modo de recolección:</strong> Forrajeo nocturno o diurno por insectos, néctar y mielato.</li>
+                <li><strong>Defensa:</strong> Gran tamaño y mandíbulas; algunas secretan sustancias repelentes.</li>
+                <li><strong>Impacto:</strong> Pueden dañar estructuras de madera si anidan en edificaciones.</li>
+              </ul>
+            </div>
+
+            <div class="species">
+              <h3>Hormiga argentina (<em>Linepithema humile</em>)</h3>
+              <p class="muted">Especie invasora que forma supercolonias.</p>
+              <ul>
+                <li><strong>Modo de ataque:</strong> Competitivas por recursos; desplazan especies nativas.</li>
+                <li><strong>Recolección:</strong> Fuertemente atrayentes a alimentos azucarados y proteínas.</li>
+                <li><strong>Importancia:</strong> Impacto ecológico negativo en zonas invadidas.</li>
+              </ul>
+            </div>
+
+            <div class="species">
+              <h3>Ataque/defensa especializada: Hormiga balas (<em>Paraponera clavata</em>)</h3>
+              <p class="muted">Picadura extremadamente dolorosa —"dolorero".</p>
+              <ul>
+                <li><strong>Ataque:</strong> No cazan en masa; su picadura es disuasoria contra depredadores.</li>
+                <li><strong>Defensa:</strong> Veneno potente; gran tamaño corporal.</li>
+                <li><strong>Recolección:</strong> Cazan artrópodos y recolectan néctar.</li>
+              </ul>
+            </div>
+
+          </div>
+        </section>
+
+        <section id="comportamiento" style="margin-top:18px">
+          <h2>Comportamiento: ataque, defensa y recolección</h2>
+
+          <h3>Recolección y comunicación</h3>
+          <p>Las hormigas emplean feromonas para marcar caminos hacia fuentes de alimento. Cuando una obrera encuentra comida, regresa al nido dejando una traza química; otras obreras siguen y refuerzan la ruta. Existen métodos cooperativos: transporte en cadena, división de trabajo y uso de senderos trazados.</p>
+
+          <h3>Modo de ataque</h3>
+          <p>El ataque depende de la especie: algunas (ejército) atacan en masa, otras usan picaduras o pinchazos, y algunas inmovilizan a la presa con mandíbulas para luego procesarla. Las feromonas de alarma convocan refuerzos y coordinan ataques.</p>
+
+          <h3>Defensa</h3>
+          <p>Las defensas incluyen mandíbulas fuertes, aguijones con veneno, secreciones que irritan, comportamientos de sacrificio (por ejemplo hormigas que se explotan pegando su cuerpo) y la formación de barricadas vivientes para proteger la colonia.</p>
+
+          <h3>Castas y división de trabajo</h3>
+          <p>Las colonias tienen castas: reinas (y veces múltiples reinas), obreras (a veces con subcastas: pequeñas, medianas, grandes), soldados y machos. Las obreras realizan forrajeo, cuidado de cría, construcción y defensa según la edad y el tamaño.</p>
+
+        </section>
+
+        <section id="importancia" style="margin-top:18px">
+          <h2>Importancia ecológica y beneficios</h2>
+          <ul>
+            <li><strong>Reciclaje de nutrientes:</strong> Descomponen materia orgánica y mejoran la estructura del suelo.</li>
+            <li><strong>Dispersión de semillas:</strong> Muchas especies dispersan semillas (mirmecocoria), ayudando a plantas a colonizar áreas.</li>
+            <li><strong>Control biológico:</strong> Predan insectos plaga y ayudan a regular poblaciones de artrópodos.</li>
+            <li><strong>Indicadores ambientales:</strong> La presencia o ausencia de ciertas hormigas revela la salud del ecosistema.</li>
+          </ul>
+        </section>
+
+        <section id="curiosidades" style="margin-top:18px">
+          <h2>Curiosidades</h2>
+          <ul>
+            <li>Algunas hormigas practican la agricultura (cultivan hongos) —las cortadoras de hojas.</li>
+            <li>Las hormigas africanas <em>Dorylus</em> (ejército) y americanas <em>Eciton</em> forman columnas que parecen ríos de insectos.</li>
+            <li>Existen hormigas que "pastorean" pulgones para obtener mielato, protegiéndolos de depredadores.</li>
+            <li>La hormiga con la picadura más dolorosa conocida es la <em>Paraponera clavata</em> (hormiga bala).</li>
+            <li>Las supercolonias invasoras (ej. hormiga argentina) pueden abarcar centenares de kilómetros y millones de individuos.</li>
+          </ul>
+        </section>
+
+        <section id="interaccion-humana" style="margin-top:18px">
+          <h2>Interacción con humanos, problemas y manejo</h2>
+          <p>Algunas especies son plagas (hormigas de fuego, argentinas, carpinteras) y afectan la agricultura, la ganadería y las estructuras. El manejo incluye medidas culturales (limpieza, bloqueo de entradas), trampas, cebos específicos y control químico profesional. Para especies beneficiosas, se recomienda conservación y evitar el uso indiscriminado de insecticidas.</p>
+        </section>
+
+        <section id="reproduccion" style="margin-top:18px">
+          <h2>Reproducción y ciclo de vida</h2>
+          <p>La mayoría de las colonias nacen tras vuelos nupciales donde machos y reinas aladas se aparean; la reina inicia la colonia poniendo huevos que darán lugar a obreras. Algunas especies se reproducen por partición de colonia o por fundación dependiente (reina con ayuda de obreras).</p>
+        </section>
+
+        <section id="conservacion" style="margin-top:18px">
+          <h2>Conservación</h2>
+          <p>Las hormigas son esenciales para ecosistemas; la pérdida de hábitat, pesticidas y especies invasoras amenazan comunidades locales. Mantener áreas naturales, reducir el uso de químicos y monitorear invasiones son medidas importantes.</p>
+        </section>
+
+        <footer>
+          <p>Créditos: síntesis informativa basada en conocimiento entomológico general. Para profundizar en una especie o región específica, consulta bibliografía especializada o universidades de tu país.</p>
+        </footer>
+      </article>
+
+      <aside>
+        <div class="card">
+          <h3>Contenido rápido</h3>
+          <ul>
+            <li><a href="#variedades">Variedades</a></li>
+            <li><a href="#comportamiento">Comportamiento</a></li>
+            <li><a href="#importancia">Importancia</a></li>
+            <li><a href="#curiosidades">Curiosidades</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Ficha rápida: Cómo identificar</h3>
+          <p class="muted">Observa tamaño, color, presencia de aguijón, número de segmentos en el pedicelo y comportamiento de forrajeo. Fotografías y guías regionales ayudan a la identificación precisa.</p>
+        </div>
+
+        <div class="card">
+          <h3>Preguntas frecuentes</h3>
+          <div class="faq">
+            <details>
+              <summary>¿Todas las hormigas pican?</summary>
+              <p>No. Muchas solo muerden con mandíbulas; otras tienen aguijón y veneno que pica o causa reacciones.</p>
+            </details>
+            <details>
+              <summary>¿Cómo evitar infestaciones en casa?</summary>
+              <p>Mantén alimentos sellados, limpia residuos, sella grietas y usa cebos específicos si es necesario.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Recursos</h3>
+          <p class="muted">Si quieres, puedo generar una versión imprimible (PDF) o una presentación basada en esta página.</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    // Pequeña interactividad: activar enlaces del nav y smooth scroll
+    document.querySelectorAll('nav a').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const id=a.getAttribute('href').slice(1);
+        document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
